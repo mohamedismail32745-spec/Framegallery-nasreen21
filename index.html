@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Frames Gallery21 | Personalized Gifts • Made with Love</title>
+<meta name="description" content="Frames Gallery21 by Nasreen Fathima: custom photo frames, Nikkah and wedding frames, resin art, gift hampers, bouquets and invitations. Order on WhatsApp.">
+<meta name="keywords" content="personalized gifts, custom photo frames, nikkah frames, resin art, gift hampers, wedding invitations, Frames Gallery21">
+<meta name="theme-color" content="#FBF6EE">
+<meta property="og:title" content="Frames Gallery21 | Personalized Gifts • Made with Love">
+<meta property="og:description" content="Custom frames, hampers, bouquets and invitations designed with care by Nasreen Fathima.">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<noscript><style>.reveal,.hang{opacity:1!important;transform:none!important}</style></noscript>
+</head>
+<body>
+<div class="intro" id="intro"><div class="intro-ring"></div><h1>Frames Gallery21</h1><p>Personalized Gifts • Made with Love</p><button class="skip" id="skip">Skip</button></div>
+
+<header class="nav glass">
+  <a href="#home" class="logo">Frames Gallery21</a>
+  <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false">☰</button>
+  <nav id="menu"><a href="#gallery">Gallery</a><a href="#about">About</a><a href="#collections">Collections</a><a href="#custom">Custom Design</a><a href="#order">Order</a><a href="#contact">Contact</a></nav>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <div class="glow g1"></div><div class="glow g2"></div>
+  <canvas class="particles" id="particles" aria-hidden="true"></canvas>
+  <div class="stage" aria-hidden="true">
+    <div class="cube"><i class="face front"></i><i class="face back"></i><i class="face right"></i><i class="face left"></i><i class="face top"></i><i class="face bottom"></i><span class="bow"></span></div>
+    <div class="float-frame f1"><span></span></div><div class="float-frame f2"><span></span></div>
+  </div>
+  <div class="hero-copy">
+    <h1>Frames Gallery21</h1>
+    <p class="tagline">Personalized Gifts • Made with Love</p>
+    <p class="lede">Frames, hampers and bouquets designed by hand for the moments you want to keep.</p>
+    <div class="cta-row"><a class="btn gold" href="#collections">🎁 Shop Now</a><a class="btn ghost glass" href="#custom">✨ Customize Your Gift</a></div>
+  </div>
+</section>
+
+<section id="gallery" class="wall-section">
+  <h2 class="reveal">Every gift holds a story</h2><p class="sub reveal">Tap a frame to step closer.</p>
+  <div class="wall"><div class="rail"></div><div class="hangers" id="hangers"></div></div>
+</section>
+
+<section id="about" class="section alt"><div class="about reveal">
+  <h2>About Frames Gallery21</h2>
+  <p>Frames Gallery21 is a personalized gifts and creative design studio run by Nasreen Fathima. Every frame, hamper, bouquet and invitation is designed around your photographs, your names and your occasion.</p>
+  <p>From Nikkah and wedding keepsakes to birthday surprises and resin art, each piece is planned with you, previewed on WhatsApp, and finished by hand with care.</p>
+</div></section>
+
+<section id="collections" class="section">
+  <h2 class="reveal">Our Design Collections</h2><p class="sub reveal">Choose a collection to see its designs. Prices are starting prices.</p>
+  <div class="chips" id="chips"></div>
+  <div class="designs glass" id="designs"></div>
+  <div class="grid cats" id="cats"></div>
+</section>
+
+<section id="custom" class="section alt">
+  <h2 class="reveal">Create Your Own Design</h2><p class="sub reveal">Tell us your idea. We design it and share a preview on WhatsApp before we make it.</p>
+  <form class="form glass reveal" id="customForm">
+    <label class="field full"><span>Upload your photo</span><span class="file"><em id="cFileName">Choose a photo</em><input type="file" id="cFile" accept="image/*"></span></label>
+    <label class="field"><span>Design category</span><select id="cCat"></select></label>
+    <label class="field"><span>Custom name</span><input id="cName" placeholder="Name to print on the design"></label>
+    <label class="field"><span>Size</span><select id="cSize"></select></label>
+    <label class="field"><span>Preferred color</span><select id="cColor"></select></label>
+    <label class="field full"><span>Special instructions</span><textarea id="cNotes" rows="3" placeholder="Quote, date, theme, anything we should know"></textarea></label>
+    <button class="btn gold full" type="submit">📩 Send design request on WhatsApp</button>
+    <p class="note full" id="cNote" hidden></p>
+  </form>
+</section>
+
+<section id="order" class="section">
+  <h2 class="reveal">Order Now</h2><p class="sub reveal">Fill in the details. WhatsApp opens with your order ready to send to Nasreen Fathima.</p>
+  <form class="form glass reveal" id="orderForm">
+    <label class="field"><span>Customer name</span><input id="oName" required autocomplete="name"></label>
+    <label class="field"><span>WhatsApp number</span><input id="oPhone" required type="tel" inputmode="tel" autocomplete="tel"></label>
+    <label class="field"><span>Product category</span><select id="oCat"></select></label>
+    <label class="field"><span>Design selection</span><select id="oDesign"></select></label>
+    <label class="field"><span>Photo upload</span><span class="file"><em id="oFileName">Choose a photo</em><input type="file" id="oFile" accept="image/*"></span></label>
+    <label class="field"><span>Required size</span><select id="oSize"></select></label>
+    <label class="field"><span>Quantity</span><input id="oQty" type="number" min="1" max="500" value="1"></label>
+    <label class="field"><span>Budget (₹)</span><input id="oBudget" type="number" min="0"></label>
+    <label class="field full"><span>Delivery location</span><input id="oLoc" required placeholder="City, area and pincode"></label>
+    <label class="field full"><span>Additional instructions</span><textarea id="oNotes" rows="3"></textarea></label>
+    <button class="btn whatsapp full pulse" type="submit">💬 Order on WhatsApp</button>
+    <p class="note full" id="oNote" role="status" hidden></p>
+  </form>
+</section>
+
+<section id="contact" class="section"><div class="contact glass reveal">
+  <h2>Contact Us</h2>
+  <p><b>Designer:</b> Nasreen Fathima<br><b>Brand:</b> Frames Gallery21<br><b>WhatsApp:</b> <span id="waShow"></span></p>
+  <div class="cta-row"><a class="btn whatsapp" id="waLink" target="_blank" rel="noopener noreferrer">💬 Chat on WhatsApp</a><a class="btn ghost" id="igLink" target="_blank" rel="noopener noreferrer">📸 Instagram</a><a class="btn ghost" id="telLink">📞 Call</a></div>
+</div></section>
+</main>
+
+<footer class="footer"><div class="logo">Frames Gallery21</div><p>Personalized Gifts • Made with Love</p><p class="small">Customized with Care.</p></footer>
+
+<div class="zoom" id="zoom" aria-hidden="true"><div class="zoom-in">
+  <div class="big" id="big"></div>
+  <div class="zoom-info"><h3 id="zName"></h3><p>Made to order with your photos, names and colors. We share a preview on WhatsApp before we start.</p><div class="chips" id="zChips"></div><p class="price" id="zPrice"></p><button class="btn gold" id="zOrder">🛍️ Order this</button></div>
+  <button class="zoom-close" id="zClose" aria-label="Back to gallery">✕</button>
+</div></div>
+<script src="script.js"></script>
+</body>
+</html>
